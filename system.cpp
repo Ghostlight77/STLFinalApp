@@ -162,19 +162,25 @@ void ManufacturingSystem::load_data() {
 
     ifstream prod_file("products.txt");
     if (prod_file) {
-        string headers;
-        getline(prod_file, headers);
-        string id, name, cat;
-        double time, cost;
-        while (getline(prod_file, id, '\t')) {
-            if (id == "") continue;
-            getline(prod_file, name, '\t');
-            getline(prod_file, cat, '\t');
-            prod_file >> time;
-            prod_file.ignore();
-            prod_file >> cost;
-            prod_file.ignore();
-            products[id] = Product(id, name, cat, time, cost);
+        string line;
+        getline(prod_file, line); // skip header line
+        while (getline(prod_file, line)) {
+            if (!line.empty() && line.back() == '\r') {
+                line.pop_back();
+            }
+            if (line == "") continue;
+
+            stringstream ss(line);
+            string id, name, cat, time_str, cost_str;
+            getline(ss, id, '\t');
+            getline(ss, name, '\t');
+            getline(ss, cat, '\t');
+            getline(ss, time_str, '\t');
+            getline(ss, cost_str, '\t');
+
+            if (id != "" && time_str != "" && cost_str != "") {
+                products[id] = Product(id, name, cat, stod(time_str), stod(cost_str));
+            }
         }
         prod_file.close();
     }
