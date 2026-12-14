@@ -9,3 +9,4 @@ WO-1007	P-107	80	80	Medium	Completed	WS-001	2026-11-28
 WO-1008	P-108	60	0	Low	Cancelled	Unassigned	2026-12-03
 WO-1009	P-101	120	45	High	In-Progress	WS-002	2026-12-06
 WO-1010	P-104	35	0	High	Pending	Unassigned	2026-12-09
+WO-6767	P-102	1	1	High	In-Progress	WS-001	2027-01-21

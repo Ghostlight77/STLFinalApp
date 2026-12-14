@@ -6,6 +6,7 @@
 #include <numeric>
 #include "system.h"
 
+
 using namespace std;
 
 Product::Product() {

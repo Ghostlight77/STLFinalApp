@@ -1,5 +1,6 @@
 This is a console C++ program I built for managing manufacturing work orders. Instead of using spreadsheets or paper schedules, managers can view products, workstations, and work orders, create new orders, assign them to available stations, and update progress, priority, or status. You can also search, sort, filter, and export a summary report to manufacturing_report.txt, and the program automatically loads data on startup and saves changes when you exit.
 
+
 View Work Orders displays all current work orders along with their progress, priority, status, assigned station, and due date.
 
 View Products shows all available products with their category, estimated production time, and cost per unit.
