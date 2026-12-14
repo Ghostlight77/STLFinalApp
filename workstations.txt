@@ -1,5 +1,6 @@
-WS-001|CNC Milling Machine|Machining|Operational
-WS-002|Laser Cutting Station|Metal Fabrication|Operational
-WS-003|Welding Station|Metal Fabrication|Under Maintenance
-WS-004|Powder Coating Booth|Finishing|Operational
-WS-005|Final Assembly Line|Assembly|Unavailable
+ID	Name	Department	Status
+WS-001	CNC Milling Machine	Machining	Operational
+WS-002	Laser Cutting Station	Metal Fabrication	Operational
+WS-003	Welding Station	Metal Fabrication	Under Maintenance
+WS-004	Powder Coating Booth	Finishing	Operational
+WS-005	Final Assembly Line	Assembly	Unavailable
