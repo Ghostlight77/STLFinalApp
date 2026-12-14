@@ -1,1 +1,11 @@
 OrderID	ProductID	Ordered	Completed	Priority	Status	StationID	DueDate
+WO-1001	P-101	100	100	High	Completed	WS-002	2026-12-01
+WO-1002	P-102	50	20	High	In-Progress	WS-001	2026-12-05
+WO-1003	P-103	15	0	High	Pending	Unassigned	2026-12-08
+WO-1004	P-104	40	15	Medium	In-Progress	WS-004	2026-12-10
+WO-1005	P-105	30	10	Medium	On-Hold	WS-001	2026-12-12
+WO-1006	P-106	25	0	Low	Pending	Unassigned	2026-12-15
+WO-1007	P-107	80	80	Medium	Completed	WS-001	2026-11-28
+WO-1008	P-108	60	0	Low	Cancelled	Unassigned	2026-12-03
+WO-1009	P-101	120	45	High	In-Progress	WS-002	2026-12-06
+WO-1010	P-104	35	0	High	Pending	Unassigned	2026-12-09
