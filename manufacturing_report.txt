@@ -1,0 +1,5 @@
+MANUFACTURING OPERATIONS SUMMARY REPORT
+Total Work Orders: 0
+
+ORDER     PROD      PROGRESS    STATUS        STATION
+---------------------------------------------------------

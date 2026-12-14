@@ -1,0 +1,8 @@
+P-101|Steel Mounting Bracket|Metal Fabrication|0.25|14.50
+P-102|Aluminum Housing|Machining|0.75|42.00
+P-103|Heavy Duty Chassis|Metal Fabrication|1.50|115.00
+P-104|Control Panel Enclosure|Finishing|0.60|55.00
+P-105|Hydraulic Valve Block|Machining|1.20|88.75
+P-106|Conveyor Roller Frame|Assembly|0.90|64.00
+P-107|Industrial Gear Shaft|Machining|0.50|31.25
+P-108|Safety Guard Rail|Finishing|0.40|27.50
